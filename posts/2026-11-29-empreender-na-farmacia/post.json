@@ -1,0 +1,50 @@
+{
+ "formato": "stories",
+ "tag": "Domingo de enquete · Carreira",
+ "telas": [
+  {
+   "tipo": "capa",
+   "titulo": "Já pensou em <em>empreender</em> como farmacêutico?",
+   "lead": "Carreira não é só emprego. Há caminhos de negócio próprio, e <b>cada um pede um preparo diferente</b>.",
+   "dica": "Toque para continuar →"
+  },
+  {
+   "tipo": "lista",
+   "selo": "Três caminhos",
+   "titulo": "Onde o farmacêutico pode empreender",
+   "itens": [
+    "<b>Consultório farmacêutico:</b> atendimento clínico, acompanhamento da farmacoterapia e serviços.",
+    "<b>Consultoria:</b> apoiar farmácias e empresas em regularização, processos e treinamento.",
+    "<b>Telefarmácia:</b> atendimento a distância, dentro das regras do CFF."
+   ],
+   "alerta": "Antes de escolher, responda: <b>que problema eu resolvo, e para quem?</b>",
+   "nota": "Consultório e telefarmácia têm regras próprias de registro e licenciamento. Confira antes de abrir."
+  },
+  {
+   "tipo": "enquete",
+   "selo": "Enquete",
+   "pergunta": "Empreender, para você, é…",
+   "opcoes": ["Já empreendo", "Plano para os próximos anos", "Vontade, mas dá medo", "Prefiro seguir empregado"],
+   "lead": "Vote na figurinha. Todo caminho vale."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Bastidor da semana",
+   "titulo": "O que passou aqui no perfil",
+   "itens": [
+    "<b>Seg:</b> PGRSS na farmácia",
+    "<b>Ter:</b> autoridade técnica do farmacêutico",
+    "<b>Qua:</b> plano de carreira de 12 meses",
+    "<b>Qui:</b> balcão, gestão, clínica ou negócio próprio",
+    "<b>Sex:</b> Black Friday sem liquidar o descanso",
+    "<b>Sáb:</b> farmácia não é só comércio"
+   ],
+   "alerta": "Na <b>caixa de perguntas</b>: qual sua maior dúvida para empreender?"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Negócio próprio começa com plano, não só com coragem.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
