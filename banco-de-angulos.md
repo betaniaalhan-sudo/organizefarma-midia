@@ -37,6 +37,7 @@ oficial antes de ir para a arte.
 - [ ] Autoinspeção: como fazer e registrar
 - [x 2026-11-23] PGRSS: o que precisa estar no plano (RDC 222/2018: art. 2º § 1º, art. 5º, conteúdo e comprovantes do art. 6º, art. 59 para medicamentos descartados, checklist arts. 7º, 9º, 10 e 91) (carrossel)
 - [ ] Prazos de renovação que mais vencem sem ninguém perceber
+- [x 2026-11-30] ALERTA RDC 1.048/2026 (DOU 27/11/2026) altera a RDC 275/2019: CNAE compatível para toda AFE (art. 11-A); estéreis: relatório de inspeção ≤12 meses, fim da autodeclaração, transição 60/180 dias (carrossel)
 
 ## SERV — Serviços farmacêuticos
 - [ ] EAC (RDC 978/2025): o que a farmácia precisa para oferecer

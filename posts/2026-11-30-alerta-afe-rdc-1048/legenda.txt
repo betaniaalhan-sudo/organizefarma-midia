@@ -1,0 +1,26 @@
+ALERTA: a regra da AFE de farmácias e drogarias mudou, e já está valendo.
+
+A Anvisa publicou a RDC nº 1.048/2026 (DOU de 27/11/2026), que altera a RDC 275/2019, a norma da Autorização de Funcionamento (AFE) de farmácias e drogarias. Entrou em vigor na data da publicação.
+
+Para todas as farmácias e drogarias:
+- o CNPJ precisa ter a atividade econômica (CNAE) correspondente à atividade pedida ou já autorizada na AFE;
+- vale para quem está pedindo e para quem já tem AFE;
+- sem CNAE compatível, o pedido é indeferido ou a AFE é cancelada, e o recurso não tem efeito suspensivo.
+
+Para quem faz manipulação de medicamentos estéreis:
+- pedidos de concessão, mudança de endereço e ampliação que incluam estéreis precisam de relatório de inspeção da vigilância sanitária competente emitido há no máximo 12 meses, atestando os requisitos da RDC 67/2007;
+- a autodeclaração da própria farmácia não substitui mais o relatório;
+- quem já tem AFE com estéreis (ou protocolou o pedido antes de 27/11) tem até 60 dias da vigência para enviar licença sanitária vigente que cite expressamente a manipulação de estéreis, e até 180 dias para enviar relatório de inspeção emitido nos 36 meses anteriores ao protocolo do aditamento;
+- descumprir exigência ou prazo leva ao cancelamento da AFE.
+
+Por que agora: no Programa Especial de Inspeção, a Anvisa inspecionou 22 farmácias de manipulação de estéreis; 59,09% tinham condições insatisfatórias e 13,63% sofreram interdição cautelar (Anvisa, 25/11/2026).
+
+Checklist de hoje: o cartão CNPJ traz o CNAE de cada atividade da AFE? A licença sanitária está vigente e cita as atividades? Manipula estéreis? Tem relatório de inspeção recente? Os prazos estão na agenda do RT e do dono?
+
+Base normativa: RDC Anvisa nº 1.048/2026, que altera a RDC nº 275/2019. Confira também as exigências da vigilância do seu estado e do seu município.
+
+Está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Fazemos o licenciamento da sua farmácia. Chame no Direct.
+
+Salve este post e compartilhe com o RT e com o dono da farmácia.
+
+#vigilanciasanitaria #anvisa #farmacia #farmaceutico #afe
