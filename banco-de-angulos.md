@@ -71,6 +71,7 @@ oficial antes de ir para a arte.
 - [ ] Código de Ética: deveres que mais geram processo ético (conferir)
 - [ ] Licenciamento da farmácia: a ordem dos documentos (CNPJ, CRF, vigilância, AFE) (conferir)
 - [ ] Áreas de atuação do farmacêutico reconhecidas pelo CFF (conferir lista vigente)
+- [x 2026-12-01] Res. CFF 12/2026 (DOU 13/10/2026): RQE (Registro de Qualificação de Especialista): o que é, caminhos de elegibilidade (art. 6º), o que não faz (não amplia atribuições, não é requisito geral, títulos da 580/2013 não viram RQE), designação de especialista exige RQE ativo nas especialidades implementadas (reel)
 - [x 2026-11-17] Res. CFF 13/2026: atribuições do farmacêutico no cuidado das DCNTs (rastreamento, telemonitoramento, vacinação, pé diabético, curativos de menor complexidade, encaminhamento, notificação) e condições (estrutura, capacitação, protocolos, art. 8º) (reel)
 
 - [x 2026-11-28] Farmácia não é só comércio: farmácia como unidade de prestação de serviços (Lei 13.021/2014, art. 3º) e obrigações do farmacêutico (art. 13: notificar, acompanhar farmacoterapia, perfil farmacoterapêutico, orientar) (card mito × verdade)
