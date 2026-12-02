@@ -84,6 +84,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-22] Networking para farmacêutico: por onde começar sem ser invasivo (stories com enquete + bastidor da semana)
 - [x 2026-11-29] Empreender na farmácia: consultório próprio, consultoria, telefarmácia + "que problema eu resolvo, e para quem?" (stories com enquete + bastidor da semana)
 - [x 2026-11-11] Sinais de que você estagnou na carreira (card)
+- [x 2026-12-02] Antes da conversa de fim de ano, anote o que você entregou: problemas resolvidos, processos melhorados, pessoas treinadas, o que aprendeu; usar na avaliação, currículo, LinkedIn e entrevista (card)
 
 ## PERF — Perfil comportamental e energia
 - [x 2026-11-12] Você está na função certa para o seu perfil? Competência × afinidade; pessoas, processos, decisão, análise (carrossel)

@@ -1,0 +1,19 @@
+{
+ "formato": "card",
+ "tag": "Carreira · Desenvolvimento profissional",
+ "telas": [
+  {
+   "tipo": "lista",
+   "selo": "Fim de ano",
+   "titulo": "Antes da conversa de fim de ano, <em>anote o que você entregou</em>",
+   "itens": [
+    "<b>Problemas que você resolveu</b>: a ruptura, a fila, a exigência da vigilância",
+    "<b>Processos que melhorou</b>: um POP revisado, uma rotina que ficou mais simples",
+    "<b>Pessoas que você treinou</b>: quem aprendeu algo com você este ano",
+    "<b>O que você aprendeu</b>: cursos, especialização, registros e certificados"
+   ],
+   "nota": "O que não fica anotado costuma ser esquecido, até por você.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
