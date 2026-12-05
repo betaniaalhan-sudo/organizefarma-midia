@@ -21,6 +21,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-21] Receita de papel continua válida com o SNCR; emissão eletrônica opcional; desde 30/10/2026 receita branca emitida eletronicamente integrada ao SNCR (card mito × verdade)
 - [ ] Receita escaneada ou fotografada não é receita eletrônica
 - [ ] Validade de cada receituário controlado (NR A, B, B2, RCE)
+- [x 2026-12-05] Notificação de outro estado vale: A, B, B2 e Especial de retinoides com validade nacional de 30 dias, talidomida 20 dias; NRA e RCE de outra UF sem visto da vigilância (RDC 873/2024; Perguntas e Respostas SNCR, perguntas 1 a 4) (card mito × verdade)
 - [ ] Quantidade máxima por receita (Portaria 344/98)
 
 ## ATM — Antimicrobianos e GLP-1

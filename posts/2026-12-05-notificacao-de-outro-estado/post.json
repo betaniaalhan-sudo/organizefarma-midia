@@ -1,0 +1,14 @@
+{
+ "formato": "card",
+ "tag": "Mito × Verdade · Vigilância sanitária",
+ "telas": [
+  {
+   "tipo": "mito",
+   "selo": "RDC Anvisa 873/2024",
+   "mito": "Notificação de receita emitida em outro estado não vale na minha farmácia.",
+   "verdade": "Desde 18/07/2024, as notificações <b>A, B, B2</b> e a <b>Especial de retinoides</b> valem em <b>todo o território nacional por 30 dias</b>. A de <b>talidomida</b>, por <b>20 dias</b>. E a notificação A de outro estado <b>não precisa mais de visto</b> da vigilância local. Os demais requisitos da receita continuam valendo.",
+   "nota": "Fonte: RDC Anvisa nº 873/2024; Anvisa, Perguntas e Respostas do SNCR (perguntas 1 a 4).",
+   "cta": "Está com dificuldade? <b>Fale com a Organize Farma.</b> Nós resolvemos para você. Chame no Direct."
+  }
+ ]
+}
