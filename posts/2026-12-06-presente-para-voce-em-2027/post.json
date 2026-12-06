@@ -1,0 +1,49 @@
+{
+ "formato": "stories",
+ "tag": "Domingo de enquete · Leveza",
+ "telas": [
+  {
+   "tipo": "capa",
+   "titulo": "Dezembro chegou. Qual <em>presente</em> você quer dar a si mesmo em 2027?",
+   "lead": "Antes da correria do fim de ano, <b>um minuto só para você</b>.",
+   "dica": "Toque para continuar →"
+  },
+  {
+   "tipo": "lista",
+   "selo": "Para fechar 2026",
+   "titulo": "Três perguntas com calma",
+   "itens": [
+    "<b>O que fez este ano valer a pena?</b> Uma pessoa, uma conquista, um dia bom.",
+    "<b>Com quem quero passar mais tempo?</b> Família, amigos, você mesmo.",
+    "<b>O que posso deixar em 2026?</b> Um hábito, uma cobrança, um peso."
+   ],
+   "alerta": "Não precisa de resposta perfeita. <b>Precisa de resposta sincera.</b>"
+  },
+  {
+   "tipo": "enquete",
+   "selo": "Enquete",
+   "pergunta": "Em 2027, o que você quer ter mais?",
+   "opcoes": ["Tempo com quem amo", "Descanso de verdade", "Crescimento na carreira", "Tranquilidade no trabalho"],
+   "lead": "Vote na figurinha. Não existe resposta errada."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Bastidor da semana",
+   "titulo": "O que passou aqui no perfil",
+   "itens": [
+    "<b>Seg:</b> alerta da RDC 1.048/2026 (AFE)",
+    "<b>Ter:</b> RQE, o registro de especialista do CFF",
+    "<b>Qua:</b> anote o que você entregou em 2026",
+    "<b>Qui:</b> por que o mesmo trabalho cansa um e anima outro",
+    "<b>Sex:</b> amigo secreto do farmacêutico",
+    "<b>Sáb:</b> notificação de outro estado vale"
+   ],
+   "alerta": "Na <b>caixa de perguntas</b>: qual presente você vai se dar em 2027?"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Cuidar da carreira também é cuidar do seu tempo.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
