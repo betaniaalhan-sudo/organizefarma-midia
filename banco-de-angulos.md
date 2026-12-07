@@ -48,7 +48,7 @@ oficial antes de ir para a arte.
 - [ ] Declaração de serviço farmacêutico: o que não pode faltar
 
 ## PUB — Publicidade e comunicação (RDC 96/2008)
-- [ ] O que a farmácia pode e não pode postar sobre medicamentos
+- [x 2026-12-07] O que a farmácia pode e não pode postar sobre medicamentos: sob prescrição só para profissionais (arts. 27, 29, 32), preço em lista e preço integral no desconto (arts. 11, 18, 47), medicamento não é prêmio/brinde (arts. 5º, 8º, 10), MIP com advertência e sem celebridade (arts. 23, 24, 26) + checklist (carrossel, RDC 96/2008)
 - [ ] Promoção de MIP: frases que viram infração
 - [ ] Vitrine e gôndola: exposição de medicamentos
 - [ ] Influenciador e farmácia: cuidados
