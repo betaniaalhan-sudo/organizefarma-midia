@@ -67,7 +67,7 @@ oficial antes de ir para a arte.
 - [ ] Atribuições clínicas do farmacêutico (Res. CFF 585/2013)
 - [ ] Prescrição farmacêutica: o que o farmacêutico pode prescrever (Res. CFF 586/2013)
 - [x 2026-11-10] Telefarmácia: o que a Res. CFF 727/2022 permite, regras e o que não é telefarmácia (reel)
-- [ ] Consultório farmacêutico: o que precisa para registrar e funcionar (conferir)
+- [x 2026-12-08] Consultório farmacêutico: registro no CRF (Res. CFF 720/2022: definição e autônomo/dentro de serviço de saúde arts. 1º-2º; documentos PJ/PF art. 3º; CNES art. 5º; compartilhamento art. 6º; só serviços regulamentados art. 7º; Res. CFF 14/2024 art. 53, XV) (reel)
 - [ ] Responsabilidade técnica × direção técnica: o que cada uma assume (conferir)
 - [ ] Código de Ética: deveres que mais geram processo ético (conferir)
 - [ ] Licenciamento da farmácia: a ordem dos documentos (CNPJ, CRF, vigilância, AFE) (conferir)
