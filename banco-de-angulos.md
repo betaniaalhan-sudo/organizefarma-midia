@@ -110,4 +110,4 @@ oficial antes de ir para a arte.
 - [x 2026-11-07] Farmacêutico presente em todo o horário de funcionamento, não só o RT no papel (Lei 13.021/2014, art. 6º, I) (card mito × verdade)
 - [ ] Como treinar a equipe do balcão em 15 minutos por semana
 - [ ] Rotina semanal do RT que evita autuação
-- [ ] Liderança no balcão: delegar sem perder a responsabilidade
+- [x 2026-12-09] Liderança no balcão: delegar sem perder a responsabilidade: 4 passos (escolher a tarefa, explicar o resultado esperado, combinar a conferência, reconhecer e ajustar); atribuições privativas continuam com o farmacêutico (Decreto 85.878/1981, art. 1º) (card)

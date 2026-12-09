@@ -1,0 +1,19 @@
+{
+ "formato": "card",
+ "tag": "Carreira · Liderança",
+ "telas": [
+  {
+   "tipo": "lista",
+   "selo": "Liderança no balcão",
+   "titulo": "Delegar não é largar: <em>4 passos para dividir o trabalho</em>",
+   "itens": [
+    "<b>Escolha o que sai da sua mão</b>: reposição, conferência de validade, organização do estoque",
+    "<b>Explique o resultado esperado</b>: o que é \"pronto\" e até quando",
+    "<b>Combine quando você confere</b>: um horário fixo, não só quando dá problema",
+    "<b>Reconheça e ajuste</b>: elogie o que deu certo e corrija em particular"
+   ],
+   "nota": "Dispensação e as demais atribuições privativas continuam com o farmacêutico (Decreto 85.878/1981, art. 1º).",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
