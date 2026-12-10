@@ -93,6 +93,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-26] Perfis diferentes no balcão, na gestão e na clínica: o que cada rotina costuma pedir (balcão, gestão, clínica, negócio próprio) + 4 perguntas para se observar; liga com o plano de 12 meses de 25/11 (carrossel)
 - [x 2026-12-03] Por que o mesmo trabalho cansa um e anima outro: encaixe (ritmo, contato, foco, autonomia) + 4 perguntas sobre a lista de entregas do ano; liga com o card de 02/12 (carrossel)
 - [x 2026-11-19] Autoconhecimento antes da próxima promoção: a promoção muda a rotina; 4 perguntas (motivo, troca, pressão, direção); crescer nem sempre é subir de cargo (carrossel)
+- [x 2026-12-10] Por que é difícil delegar: 4 frases de quem segura tudo (ninguém faz do meu jeito, eu faço mais rápido, não quero incomodar, mas eu gosto de fazer), a qualidade por trás e um ajuste para cada + teste da semana com 3 perguntas; liga com o card de 09/12 (carrossel)
 
 ## LEVE — Sextou
 - [ ] "Sextou… só que não": o farmacêutico de plantão no fim de semana (descartado em 06/11: tema sensível para donos de farmácia e entidades)
