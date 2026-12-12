@@ -1,0 +1,14 @@
+{
+ "formato": "card",
+ "tag": "Mito × Verdade · Atuação do farmacêutico",
+ "telas": [
+  {
+   "tipo": "mito",
+   "selo": "Lei 5.991/1973, arts. 35 e 41",
+   "mito": "Farmacêutico experiente decifra qualquer letra de receita e dispensa.",
+   "verdade": "A lei só permite aviar receita escrita <b>de forma legível</b>, no vernáculo e <b>sem abreviações</b> (art. 35, I). Não deu para ler com segurança? <b>Não adivinhe:</b> fale com quem prescreveu. E se a dose ultrapassar os limites farmacológicos ou houver incompatibilidade, a <b>confirmação expressa do prescritor</b> é obrigatória (art. 41).",
+   "nota": "Fonte: Lei nº 5.991/1973, art. 35, I (redação da Lei nº 14.063/2020), e art. 41.",
+   "cta": "Está com dificuldade? <b>Fale com a Organize Farma.</b> Nós resolvemos para você. Chame no Direct."
+  }
+ ]
+}

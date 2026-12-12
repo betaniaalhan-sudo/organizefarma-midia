@@ -76,6 +76,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-17] Res. CFF 13/2026: atribuições do farmacêutico no cuidado das DCNTs (rastreamento, telemonitoramento, vacinação, pé diabético, curativos de menor complexidade, encaminhamento, notificação) e condições (estrutura, capacitação, protocolos, art. 8º) (reel)
 
 - [x 2026-11-28] Farmácia não é só comércio: farmácia como unidade de prestação de serviços (Lei 13.021/2014, art. 3º) e obrigações do farmacêutico (art. 13: notificar, acompanhar farmacoterapia, perfil farmacoterapêutico, orientar) (card mito × verdade)
+- [x 2026-12-12] Receita ilegível não se adivinha: só se avia receita legível, no vernáculo e sem abreviações (Lei 5.991/1973, art. 35, I, redação da Lei 14.063/2020); dose acima dos limites ou incompatibilidade exige confirmação expressa do prescritor (art. 41) (card mito × verdade)
 - [x 2026-11-24] Autoridade técnica: o farmacêutico pode recusar dispensação irregular de controlado; ninguém pode obrigar; como agir sob pressão (orientação CFF 29/09/2026; Lei 13.021/2014, arts. 11 e 14) (reel)
 
 ## CAR — Carreira e desenvolvimento (mentoria)
