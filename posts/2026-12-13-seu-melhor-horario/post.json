@@ -1,0 +1,50 @@
+{
+ "formato": "stories",
+ "tag": "Domingo de enquete · Perfil",
+ "telas": [
+  {
+   "tipo": "capa",
+   "titulo": "Em que hora do dia você <em>rende mais</em>?",
+   "lead": "Tem quem resolva tudo cedo e quem só engrene depois do almoço. <b>Você sabe qual é o seu horário?</b>",
+   "dica": "Toque para continuar →"
+  },
+  {
+   "tipo": "enquete",
+   "selo": "Enquete",
+   "pergunta": "Quando você rende mais no trabalho?",
+   "opcoes": ["Logo cedo", "Depois do almoço", "No fim do dia", "Depende do dia"],
+   "lead": "Vote na figurinha. Não existe resposta errada."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Teste da semana",
+   "titulo": "Observe antes de mudar",
+   "itens": [
+    "<b>Anote</b> em que horário a tarefa difícil saiu mais fácil.",
+    "<b>Reserve</b> esse horário para o que pede foco: escrituração, pedido de compras, estudo.",
+    "<b>Deixe</b> o que é mais automático para quando a energia cai.",
+    "<b>Não escolhe o turno?</b> Escolha a ordem das tarefas dentro dele."
+   ],
+   "alerta": "O balcão não espera. <b>Mas a ordem do resto, muitas vezes, é você quem decide.</b>"
+  },
+  {
+   "tipo": "lista",
+   "selo": "Bastidor da semana",
+   "titulo": "O que passou aqui no perfil",
+   "itens": [
+    "<b>Seg:</b> o que a farmácia não pode postar sobre medicamentos",
+    "<b>Ter:</b> registro do consultório farmacêutico no CRF",
+    "<b>Qua:</b> delegar não é largar",
+    "<b>Qui:</b> por que é difícil delegar",
+    "<b>Sex:</b> o farmacêutico na ceia de Natal",
+    "<b>Sáb:</b> receita ilegível não se adivinha"
+   ],
+   "alerta": "Na <b>caixa de perguntas</b>: que tarefa você vai trocar de horário esta semana?"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Energia bem usada também é tempo de qualidade.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
