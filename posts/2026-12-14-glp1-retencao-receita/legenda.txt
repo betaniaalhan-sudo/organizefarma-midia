@@ -10,9 +10,11 @@ Uso contínuo: com indicação de uso contínuo e quantidade para cada 30 dias, 
 
 Retenção e registro: retém a 2ª via e devolve a 1ª (art. 10). Nas duas vias, data, quantidade, lote e rubrica do farmacêutico (art. 10, § 3º). Se o paciente comprou antes em outra farmácia, confira a venda anterior, tire cópia da via dele e ateste nas duas vias.
 
+RET no SNCR (receita eletrônica com número do SNCR): entre em sncr.anvisa.gov.br com a conta gov.br, consulte o número e confira se bate com a receita, o tipo, o meio eletrônico, a situação e o prescritor. Confira a assinatura avançada ou qualificada (serviço Validar, do ITI). Em "Utilizar Receita", informe CPF do comprador, "Agonista de GLP-1", data de emissão, registro do medicamento, lote e quantidade. Só dispense com status "autorizada" ou "utilizada parcialmente" (uso contínuo com saldo). Cancelada ou inválida, não. Receita em papel continua válida, e a transição para emissão de RCE e RET foi prorrogada até 03/03/2027.
+
 Escrituração: entradas e saídas registradas desde 23/06/2025, em livro ou sistema; registros guardados por 2 anos (art. 22). Para o SNGPC, siga o cronograma da Anvisa.
 
-Base normativa: RDC Anvisa nº 471/2021 e RDC nº 973/2025; IN nº 360/2025; Perguntas e Respostas da Anvisa sobre os agonistas de GLP-1. Confira também as regras da vigilância sanitária do seu estado e do seu município.
+Base normativa: RDC Anvisa nº 471/2021 e RDC nº 973/2025; IN nº 360/2025; RDC nº 1.000/2025 (SNCR); Perguntas e Respostas da Anvisa sobre os agonistas de GLP-1; Manual e Cartilha do SNCR para farmácias. Confira também as regras da vigilância sanitária do seu estado e do seu município.
 
 Está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct.
 
