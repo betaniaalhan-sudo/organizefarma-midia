@@ -1,0 +1,20 @@
+Tela 1:
+Arte em fundo azul-marinho da Organize Farma. Título: "Canetas de GLP-1 no balcão: o que conferir antes de dispensar". Texto: desde 23/06/2025, os agonistas de GLP-1 só saem da farmácia com retenção da receita (RDC Anvisa 471/2021, alterada pela RDC 973/2025, e IN 360/2025). Arraste para o lado.
+
+Tela 2:
+Selo: validade. Número em destaque: 90 dias. Título: "de validade da receita, contados da emissão". Vale para semaglutida, liraglutida, dulaglutida, tirzepatida e lixisenatida (IN 360/2025, artigo 2º, parágrafo 1º). A receita de antimicrobiano continua valendo 10 dias (RDC 471/2021, artigo 7º).
+
+Tela 3:
+Selo: a receita. Título: "Em 2 vias, legível e sem rasuras". Paciente: nome completo, idade e sexo. Medicamento: nome pela DCB, dose ou concentração, forma farmacêutica, posologia e quantidade em algarismos arábicos. Prescritor: nome, inscrição no conselho, endereço, telefone, assinatura e carimbo. Data da emissão. Destaque: receita eletrônica só com assinatura eletrônica avançada do prescritor (Lei 14.063/2020). Nota: RDC 471/2021, artigo 6º, parágrafo único; Perguntas e Respostas da Anvisa sobre GLP-1.
+
+Tela 4:
+Selo: uso contínuo. Título: "Uma receita, até 90 dias de tratamento". A receita traz a indicação de uso contínuo e a quantidade para cada 30 dias (artigo 9º, parágrafo 1º). Pode ser usada em compras posteriores dentro de 90 dias da emissão (artigo 9º). Cada dispensação cobre pelo menos 30 dias; também pode sair a quantidade dos 90 dias de uma vez.
+
+Tela 5:
+Selo: retenção e registro. Título: "Reter, registrar e atestar". Retém a 2ª via e devolve a 1ª ao paciente (artigo 10). Nas duas vias: data, quantidade, lote e rubrica do farmacêutico (artigo 10, parágrafo 3º). Paciente volta à mesma farmácia? A 2ª via já ficou retida; atesta cada nova dispensação nas duas vias. Veio de outra farmácia? Confere a venda anterior, tira cópia da via do paciente e atesta nas duas vias.
+
+Tela 6:
+Selo: escrituração. Título: "O que o fiscal vai pedir". Entradas e saídas escrituradas desde 23/06/2025, em livro específico ou sistema informatizado. Idade e sexo do paciente anotados. Receitas retidas e registros guardados por 2 anos (artigo 22). SNGPC: siga o cronograma da Anvisa e confira a situação atual no portal. Nota: confira também as exigências da vigilância sanitária do seu estado e do seu município.
+
+Tela 7:
+Logo da Organize Farma. Título: "Caneta no balcão é receita conferida." Está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct. Fontes: RDC Anvisa 471/2021, alterada pela RDC 973/2025; IN Anvisa 360/2025; Perguntas e Respostas da Anvisa sobre os agonistas de GLP-1; Lei 14.063/2020.
