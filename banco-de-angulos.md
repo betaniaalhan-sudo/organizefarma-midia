@@ -72,11 +72,15 @@ oficial antes de ir para a arte.
 - [ ] Código de Ética: deveres que mais geram processo ético (conferir)
 - [ ] Licenciamento da farmácia: a ordem dos documentos (CNPJ, CRF, vigilância, AFE) (conferir)
 - [ ] Áreas de atuação do farmacêutico reconhecidas pelo CFF (conferir lista vigente)
+- [ ] Atualização da Res. CFF 730/2022 (serviços de saúde: farmacêutico navegador, regulação, telessaúde, transição do cuidado), aprovada em 30/07/2026 (conferir número e publicação)
+- [ ] Res. CFF 2026 sobre fotobioestimulação (571ª plenária, set/2026) (conferir número e publicação)
+- [ ] Res. CFF 2026 sobre operação de equipamentos de saúde (572ª plenária, out/2026) (conferir número e publicação)
 - [x 2026-12-01] Res. CFF 12/2026 (DOU 13/10/2026): RQE (Registro de Qualificação de Especialista): o que é, caminhos de elegibilidade (art. 6º), o que não faz (não amplia atribuições, não é requisito geral, títulos da 580/2013 não viram RQE), designação de especialista exige RQE ativo nas especialidades implementadas (reel)
 - [x 2026-11-17] Res. CFF 13/2026: atribuições do farmacêutico no cuidado das DCNTs (rastreamento, telemonitoramento, vacinação, pé diabético, curativos de menor complexidade, encaminhamento, notificação) e condições (estrutura, capacitação, protocolos, art. 8º) (reel)
 
 - [x 2026-11-28] Farmácia não é só comércio: farmácia como unidade de prestação de serviços (Lei 13.021/2014, art. 3º) e obrigações do farmacêutico (art. 13: notificar, acompanhar farmacoterapia, perfil farmacoterapêutico, orientar) (card mito × verdade)
 - [x 2026-12-12] Receita ilegível não se adivinha: só se avia receita legível, no vernáculo e sem abreviações (Lei 5.991/1973, art. 35, I, redação da Lei 14.063/2020); dose acima dos limites ou incompatibilidade exige confirmação expressa do prescritor (art. 41) (card mito × verdade)
+- [x 2026-12-15] Res. CFF 7/2026 (DOU 14/08/2026): farmacêutico RT na cadeia da Cannabis (cultivo, colheita, beneficiamento primário, armazenamento, qualidade) em estabelecimento autorizado pela Anvisa (arts. 1º e 3º); atribuições do RT (arts. 2º e 4º); não privativa (art. 1º § 3º); capacitação recomendada (art. 5º); responde ao CRF e à VISA (art. 6º) (reel)
 - [x 2026-11-24] Autoridade técnica: o farmacêutico pode recusar dispensação irregular de controlado; ninguém pode obrigar; como agir sob pressão (orientação CFF 29/09/2026; Lei 13.021/2014, arts. 11 e 14) (reel)
 
 ## CAR — Carreira e desenvolvimento (mentoria)
