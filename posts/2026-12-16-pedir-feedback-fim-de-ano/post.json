@@ -1,0 +1,19 @@
+{
+ "formato": "card",
+ "tag": "Carreira · Feedback",
+ "telas": [
+  {
+   "tipo": "lista",
+   "selo": "Antes de 2027",
+   "titulo": "Peça feedback: <em>4 perguntas que rendem resposta útil</em>",
+   "itens": [
+    "<b>O que eu faço bem</b> e devo continuar fazendo?",
+    "<b>O que eu poderia fazer diferente</b> no próximo ano?",
+    "<b>Qual situação deste ano</b> eu poderia ter conduzido melhor?",
+    "<b>O que você espera de mim</b> em 2027?"
+   ],
+   "nota": "Pergunte a quem acompanha seu trabalho de perto. Ouça sem se defender, agradeça e escolha um ponto para trabalhar.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
