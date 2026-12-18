@@ -112,6 +112,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-27] Black Friday: o que o farmacêutico não coloca em liquidação (pausa para comer, orientação completa, horário de sair, folga) + mentoria (reel)
 - [x 2026-12-04] Amigo secreto da farmácia: lista de desejos do farmacêutico (receita legível, registros dos controlados, site da Anvisa e SNCR estáveis, fiscal no dia certo, validade, gerente parceiro) + mentoria (reel, lista da Dra. Betânia)
 - [x 2026-12-11] O farmacêutico na ceia de Natal: clássicos (sacola de remédios da tia, foto do exame, decifrar a letra da receita, "abre dia 25?") + na ceia você é convidado, não plantonista; dúvida séria no lugar certo + mentoria (reel)
+- [x 2026-12-18] Retrospectiva 2026 de quem vive na farmácia: hits do ano no balcão (tem o genérico, "posso tirar uma dúvida?", telefone na hora do almoço, conferir validade) + o tempo para você entrou na retrospectiva? + mentoria (reel)
 - [x 2026-12-06] Presente para você em 2027: 3 perguntas para fechar 2026 (o que fez o ano valer a pena, com quem passar mais tempo, o que deixar em 2026) + enquete "em 2027, o que você quer ter mais?" + bastidor da semana e caixa de perguntas (stories)
 
 ## CAR (antigo) — Responsabilidade técnica
