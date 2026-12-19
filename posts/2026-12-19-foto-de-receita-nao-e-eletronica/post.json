@@ -1,0 +1,14 @@
+{
+ "formato": "card",
+ "tag": "Mito × Verdade · Vigilância sanitária",
+ "telas": [
+  {
+   "tipo": "mito",
+   "selo": "RDC Anvisa 1.000/2025",
+   "mito": "Foto ou PDF da receita de papel enviado pelo WhatsApp é receita eletrônica.",
+   "verdade": "<b>Não é.</b> Para a Anvisa, papel digitalizado em PDF, foto da receita e documento físico assinado digitalmente depois <b>não são receituário eletrônico</b>. Receita eletrônica é <b>nato-digital</b>: emitida direto em sistema eletrônico, integrado ao SNCR. Na eletrônica, confira a assinatura (NR e RCE: <b>qualificada</b>; RET: avançada ou qualificada) e consulte o SNCR.",
+   "nota": "Fonte: Anvisa, webinar RDC nº 1.000/2025 (mar/2026) e Cartilha SNCR para farmácias (set/2026).",
+   "cta": "Está com dificuldade? <b>Fale com a Organize Farma.</b> Nós resolvemos para você. Chame no Direct."
+  }
+ ]
+}

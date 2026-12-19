@@ -1,0 +1,27 @@
+"O paciente mandou a foto da receita no WhatsApp. Vale como eletrônica?" Não.
+
+Mito: foto ou PDF da receita de papel é receita eletrônica.
+
+Verdade: no material oficial da Anvisa sobre a RDC nº 1.000/2025, NÃO é considerado receituário eletrônico:
+- documento em papel digitalizado (PDF);
+- imagem ou foto de receita;
+- documento físico assinado digitalmente depois.
+
+Receita eletrônica é nato-digital: nasce e é emitida diretamente em sistema eletrônico, integrado ao SNCR.
+
+Na conferência da receita eletrônica:
+- assinatura: Notificação de Receita e Receita de Controle Especial exigem assinatura qualificada (ICP-Brasil); receita sujeita à retenção aceita avançada ou qualificada;
+- valide a assinatura (para ICP-Brasil e gov.br, no Validar do ITI) e consulte a receita no SNCR. São verificações diferentes, e uma não substitui a outra;
+- o modelo eletrônico não dispensa as demais conferências da receita.
+
+E a receita de papel? Continua podendo ser usada, observadas as regras de cada documento. A prescrição eletrônica não se tornou obrigatória.
+
+Vale combinar isso com a equipe do balcão e deixar claro no POP de dispensação.
+
+Base: RDC Anvisa nº 1.000/2025; Anvisa, webinar "RDC 1000/2025: Receituários Eletrônicos e Físicos" (março/2026) e Cartilha SNCR para farmácias (setembro/2026).
+
+Está com dificuldade? Sua farmácia ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct.
+
+Salve e compartilhe com a equipe do balcão.
+
+#farmaceutico #farmacia #mitoouverdade #receitaeletronica #SNCR

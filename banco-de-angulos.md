@@ -19,7 +19,7 @@ oficial antes de ir para a arte.
 - [ ] Cancelamento de registro feito por engano (prazo e quem pode)
 - [ ] Recusa indevida: modelos antigos que ainda valem na transição
 - [x 2026-11-21] Receita de papel continua válida com o SNCR; emissão eletrônica opcional; desde 30/10/2026 receita branca emitida eletronicamente integrada ao SNCR (card mito × verdade)
-- [ ] Receita escaneada ou fotografada não é receita eletrônica
+- [x 2026-12-19] Receita escaneada ou fotografada não é receita eletrônica: PDF de papel digitalizado, foto e documento físico assinado depois não são receituário eletrônico; eletrônica é nato-digital integrada ao SNCR; assinatura NR/RCE qualificada, RET avançada ou qualificada; validar assinatura (ITI) e consultar SNCR são verificações diferentes (Anvisa: webinar RDC 1.000/2025, mar/2026; Cartilha SNCR farmácias, set/2026) (card mito × verdade)
 - [ ] Validade de cada receituário controlado (NR A, B, B2, RCE)
 - [x 2026-12-05] Notificação de outro estado vale: A, B, B2 e Especial de retinoides com validade nacional de 30 dias, talidomida 20 dias; NRA e RCE de outra UF sem visto da vigilância (RDC 873/2024; Perguntas e Respostas SNCR, perguntas 1 a 4) (card mito × verdade)
 - [ ] Quantidade máxima por receita (Portaria 344/98)
