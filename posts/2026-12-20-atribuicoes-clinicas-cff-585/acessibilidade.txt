@@ -1,0 +1,14 @@
+Tela 1:
+Arte em fundo azul-marinho da Organize Farma. Título: "Farmacêutico só dispensa?" Texto: "A Resolução CFF 585/2013 lista 28 atribuições clínicas do farmacêutico. Quantas fazem parte da sua rotina?" Toque para continuar.
+
+Tela 2:
+Arte em fundo azul-marinho. Enquete: "Qual atividade clínica você mais faz hoje?" Opções: Aferir pressão ou glicemia; Acompanhar a adesão; Consulta farmacêutica; Ainda nenhuma. Texto: "Vote na figurinha. Não existe resposta errada."
+
+Tela 3:
+Arte em fundo azul-marinho. Selo: "Res. CFF 585/2013, art. 7º". Título: "Algumas atribuições clínicas". Consulta farmacêutica em consultório ou ambiente que garanta a privacidade (inciso VII). Parâmetros bioquímicos e fisiológicos do paciente (inciso XIV). Plano de cuidado combinado com o paciente (incisos XVII e XVIII). Adesão ao tratamento: avaliar, acompanhar e promover (inciso XXVII). Rastreamento em saúde com base em evidências (inciso XXVIII). Destaque: e tudo registrado, intervenções e evolução farmacêutica no prontuário (incisos XIX e XXIII).
+
+Tela 4:
+Arte em fundo azul-marinho. Selo: "Bastidor da semana". Título: "O que passou aqui no perfil". Segunda: canetas de GLP-1 no balcão. Terça: farmacêutico RT na cadeia da Cannabis. Quarta: peça feedback antes de 2027. Quinta: como ouvir feedback sem se defender. Sexta: retrospectiva 2026 do farmacêutico. Sábado: foto de receita não é receita eletrônica. Destaque: na caixa de perguntas, que serviço clínico você quer oferecer em 2027?
+
+Tela 5:
+Logo da Organize Farma Consultoria e Treinamento. Frase: "Serviço clínico pede estrutura, registro e regularização." Texto: está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Fazemos o licenciamento de consultório farmacêutico, telefarmácia e farmácia. Chame no Direct. Fonte: Resolução CFF nº 585/2013, artigos 1º, 5º e 7º.

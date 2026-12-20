@@ -1,0 +1,52 @@
+{
+ "formato": "stories",
+ "tag": "Domingo de enquete · CFF",
+ "telas": [
+  {
+   "tipo": "capa",
+   "titulo": "Farmacêutico só <em>dispensa</em>?",
+   "lead": "A Resolução CFF 585/2013 lista <b>28 atribuições clínicas</b> do farmacêutico. Quantas fazem parte da sua rotina?",
+   "dica": "Toque para continuar →"
+  },
+  {
+   "tipo": "enquete",
+   "selo": "Enquete",
+   "pergunta": "Qual atividade clínica você mais faz hoje?",
+   "opcoes": ["Aferir pressão ou glicemia", "Acompanhar a adesão", "Consulta farmacêutica", "Ainda nenhuma"],
+   "lead": "Vote na figurinha. Não existe resposta errada."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Res. CFF 585/2013, art. 7º",
+   "titulo": "Algumas atribuições clínicas",
+   "itens": [
+    "<b>Consulta farmacêutica</b> em consultório ou ambiente que garanta a privacidade (inc. VII).",
+    "<b>Parâmetros bioquímicos e fisiológicos</b> do paciente (inc. XIV).",
+    "<b>Plano de cuidado</b> combinado com o paciente (incs. XVII e XVIII).",
+    "<b>Adesão</b> ao tratamento: avaliar, acompanhar e promover (inc. XXVII).",
+    "<b>Rastreamento em saúde</b> com base em evidências (inc. XXVIII)."
+   ],
+   "alerta": "E tudo <b>registrado</b>: intervenções e evolução farmacêutica no prontuário (incs. XIX e XXIII)."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Bastidor da semana",
+   "titulo": "O que passou aqui no perfil",
+   "itens": [
+    "<b>Seg:</b> canetas de GLP-1 no balcão",
+    "<b>Ter:</b> farmacêutico RT na cadeia da Cannabis",
+    "<b>Qua:</b> peça feedback antes de 2027",
+    "<b>Qui:</b> como ouvir feedback sem se defender",
+    "<b>Sex:</b> retrospectiva 2026 do farmacêutico",
+    "<b>Sáb:</b> foto de receita não é receita eletrônica"
+   ],
+   "alerta": "Na <b>caixa de perguntas</b>: que serviço clínico você quer oferecer em 2027?"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Serviço clínico pede estrutura, registro e regularização.",
+   "cta": "Está com dificuldade? Sua empresa ainda não resolveu isso? <b>Fale com a Organize Farma. Nós resolvemos para você.</b> Fazemos o licenciamento de consultório farmacêutico, telefarmácia e farmácia. Chame no Direct.",
+   "fontes": "Resolução CFF nº 585/2013 (DOU 25/09/2013), arts. 1º, 5º e 7º."
+  }
+ ]
+}
