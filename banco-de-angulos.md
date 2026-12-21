@@ -27,6 +27,8 @@ oficial antes de ir para a arte.
 ## ATM — Antimicrobianos e GLP-1
 - [x 2026-11-04] Validade de 10 dias da receita de antimicrobiano (card)
 - [x 2026-12-14] GLP-1: validade de 90 dias (IN 360/2025, art. 2º § 1º), receita em 2 vias e dados obrigatórios (RDC 471/2021, art. 6º), uso contínuo com quantidade a cada 30 dias e compras em 90 dias (art. 9º), retenção e registros nas duas vias (art. 10), compra em outra farmácia, escrituração desde 23/06/2025 e guarda por 2 anos (art. 22) + dispensação da RET no SNCR: consultar, conferir assinatura, "Utilizar Receita", status (Manual e Cartilha SNCR farmácias) (carrossel)
+- [x 2026-12-21] ALERTA Anvisa 16/12/2026 (23ª ROP; Voto 313/2026): suspensão cautelar por 270 dias da importação de IFA GLP-1/GIP para manipulação; situação dos estoques, pendentes (INCQS) e embarcados; vedações; checklist da farmácia magistral (carrossel)
+- [ ] Ato que formaliza a suspensão de IFA GLP-1/GIP: número, data no DOU e fim dos 270 dias (conferir publicação)
 - [ ] Retenção da 2ª via: o que conferir antes de reter
 - [ ] Antimicrobiano de uso contínuo: o que muda na receita
 - [ ] Erros comuns na escrituração de antimicrobianos
