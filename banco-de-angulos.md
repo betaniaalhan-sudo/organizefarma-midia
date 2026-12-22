@@ -67,6 +67,8 @@ oficial antes de ir para a arte.
 
 ## CFF — Atribuições, responsabilidades e licenciamento
 - [x 2026-12-20] Atribuições clínicas do farmacêutico (Res. CFF 585/2013): 28 atribuições do art. 7º; destaque para consulta em ambiente privativo (VII), parâmetros bioquímicos e fisiológicos (XIV), plano de cuidado (XVII-XVIII), adesão (XXVII), rastreamento (XXVIII), registro das intervenções e evolução no prontuário (XIX, XXIII); farmacêutico inscrito no CRF, conforme normas sanitárias (arts. 1º e 5º) (stories com enquete + bastidor da semana e caixa de perguntas)
+- [x 2026-12-22] PL 4.135/2012 (origem PLS 62/2011): farmacêutico obrigatório na assistência farmacêutica do SUS (altera a Lei 8.080/1990); aprovado na CCJC em 02/12/2026, conclusivo, prazo de recurso de 5 sessões a partir de 11/12/2026, depois redação final e sanção; ainda não é lei; o que já vale (Lei 13.021/2014, art. 5º; art. 17 vetado) (reel)
+- [ ] PL 4.135/2012: sanção e publicação no DOU (número da lei, vigência e dispositivo inserido na Lei 8.080/1990) (conferir)
 - [ ] Prescrição farmacêutica: o que o farmacêutico pode prescrever (Res. CFF 586/2013)
 - [x 2026-11-10] Telefarmácia: o que a Res. CFF 727/2022 permite, regras e o que não é telefarmácia (reel)
 - [x 2026-12-08] Consultório farmacêutico: registro no CRF (Res. CFF 720/2022: definição e autônomo/dentro de serviço de saúde arts. 1º-2º; documentos PJ/PF art. 3º; CNES art. 5º; compartilhamento art. 6º; só serviços regulamentados art. 7º; Res. CFF 14/2024 art. 53, XV) (reel)
