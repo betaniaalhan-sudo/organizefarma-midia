@@ -1,0 +1,19 @@
+{
+ "formato": "card",
+ "tag": "Carreira · Mentoria",
+ "telas": [
+  {
+   "tipo": "lista",
+   "selo": "Para 2027",
+   "titulo": "Quem ajuda você a crescer? <em>Cada um ajuda num ponto</em>",
+   "itens": [
+    "<b>Gestor:</b> olha o trabalho de hoje, combina prioridades e avalia suas entregas.",
+    "<b>Curso ou especialização:</b> traz conhecimento técnico novo.",
+    "<b>Mentor:</b> já percorreu o caminho e ajuda você a pensar o seu, com perguntas e um olhar de fora.",
+    "<b>Você:</b> decide a direção e dá o próximo passo."
+   ],
+   "nota": "Numa conversa de mentoria, chegue com uma pergunta, leve sua lista de entregas do ano e saia com um próximo passo combinado.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}

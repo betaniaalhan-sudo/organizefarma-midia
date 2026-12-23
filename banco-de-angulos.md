@@ -96,6 +96,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-29] Empreender na farmácia: consultório próprio, consultoria, telefarmácia + "que problema eu resolvo, e para quem?" (stories com enquete + bastidor da semana)
 - [x 2026-11-11] Sinais de que você estagnou na carreira (card)
 - [x 2026-12-16] Peça feedback antes de 2027: 4 perguntas que rendem resposta útil (o que faço bem e devo continuar, o que poderia fazer diferente, qual situação poderia ter conduzido melhor, o que espera de mim em 2027) + ouvir sem se defender, agradecer, escolher um ponto; liga com o card de 02/12 (card)
+- [x 2026-12-23] Quem ajuda você a crescer: gestor (trabalho de hoje, prioridades, entregas), curso/especialização (conhecimento técnico), mentor (já percorreu o caminho, perguntas e olhar de fora), você (direção e próximo passo) + como aproveitar uma conversa de mentoria (pergunta, lista de entregas, próximo passo); liga com o card de 02/12 (card)
 - [x 2026-12-02] Antes da conversa de fim de ano, anote o que você entregou: problemas resolvidos, processos melhorados, pessoas treinadas, o que aprendeu; usar na avaliação, currículo, LinkedIn e entrevista (card)
 
 ## PERF — Perfil comportamental e energia
