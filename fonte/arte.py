@@ -23,6 +23,8 @@ Tipos de tela (campo "tipo" de cada item de "telas"):
   frase   frase, [assinatura]                                     (opinião / citação)
   enquete pergunta, opcoes[], [lead]                               (stories: enquete/caixa)
   final   titulo, [cta], [fontes]                                 (logo grande)
+Qualquer tela aceita [figura]: arquivo .svg/.png na pasta do post, desenhado
+acima do texto (ilustração própria; nunca personagem ou marca de terceiros).
 Nos textos, <em>…</em> pinta de verde-limão e <b>…</b> destaca.
 
 Chamada para ação (obrigatória): a ÚLTIMA tela de todo post precisa de CTA.
@@ -107,6 +109,7 @@ li::before{{content:'';position:absolute;left:0;top:calc(40px*var(--k));width:26
 .dica{{margin-top:60px;font-size:32px;font-weight:700;color:{LIME}}}
 .logo-final{{width:560px;display:block;margin:0 auto 40px}}
 .centro{{text-align:center}}
+.figura{{display:block;margin:0 auto calc(36px*var(--k));height:calc(560px*var(--k));max-width:100%}}
 .fonte{{font-size:25px;line-height:1.45;color:#9AA3C9;margin-top:40px}}
 """
 
@@ -161,6 +164,14 @@ def faixa_cta(t):
     return f'<div class="alerta">{t["cta"]}</div>'
 
 
+def figura(t, pasta):
+    if not t.get("figura"):
+        return ""
+    arq = pasta / t["figura"]
+    mime = "image/svg+xml" if arq.suffix == ".svg" else "image/png"
+    return f'<img class="figura" src="data:{mime};base64,{base64.b64encode(arq.read_bytes()).decode()}">'
+
+
 def pagina(spec, n, total, t, w, h, vertical):
     dots = "".join(f'<span class="{"on" if i == n else ""}"></span>' for i in range(1, total + 1)) if total > 1 else ""
     pill = f'<span class="pill">{n}/{total}</span>' if total > 1 and spec["formato"] == "carrossel" else ""
@@ -171,7 +182,7 @@ def pagina(spec, n, total, t, w, h, vertical):
                  f'<span class="arroba">{ARROBA}</span></div>')
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>{css(w, h, vertical)}</style></head><body>
 <div class="topo"><span class="tag">{spec["tag"]}</span>{pill}</div>
-<div class="conteudo">{corpo(t)}{faixa_cta(t)}</div>
+<div class="conteudo">{figura(t, spec.get("_pasta", Path(".")))}{corpo(t)}{faixa_cta(t)}</div>
 <div class="rodape">{marca}<div class="dots">{dots}</div></div></body></html>"""
 
 
@@ -197,6 +208,7 @@ def renderizar(pag, html):
 def gerar(caminho_json):
     arq = Path(caminho_json).resolve()
     spec = json.loads(arq.read_text(encoding="utf-8"))
+    spec["_pasta"] = arq.parent
     fmt = spec["formato"]
     w, h = TAMANHOS[fmt]
     vertical = h > 1350

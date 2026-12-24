@@ -64,6 +64,7 @@ oficial antes de ir para a arte.
 - [x 2026-11-14] Temperatura e umidade: ar-condicionado não substitui POP de medição; geladeira medida e registrada diariamente (RDC 44/2009, art. 35) (card mito × verdade)
 - [ ] Descarte de medicamentos vencidos e PGRSS na prática
 - [x 2026-11-09] Lote proibido ou suspeita de falsificação: segregar, identificar e notificar (RDC 44/2009, arts. 31, 34 e 38) (carrossel)
+- [x 2026-12-25] Natal: Papai Noel fiscal confere a documentação (licença sanitária e AFE válidas, regularidade no CRF, POPs revisados e assinados pelo RT, PGRSS atualizado); documento vencido não ganha presente: agenda de vencimentos e renovação antes do prazo; pasta completa, fiscal feliz (reel com ilustrações, pedido da Dra. Betânia)
 
 ## CFF — Atribuições, responsabilidades e licenciamento
 - [x 2026-12-20] Atribuições clínicas do farmacêutico (Res. CFF 585/2013): 28 atribuições do art. 7º; destaque para consulta em ambiente privativo (VII), parâmetros bioquímicos e fisiológicos (XIV), plano de cuidado (XVII-XVIII), adesão (XXVII), rastreamento (XXVIII), registro das intervenções e evolução no prontuário (XIX, XXIII); farmacêutico inscrito no CRF, conforme normas sanitárias (arts. 1º e 5º) (stories com enquete + bastidor da semana e caixa de perguntas)

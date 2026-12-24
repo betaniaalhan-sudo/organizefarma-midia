@@ -1,0 +1,6 @@
+{"formato":"reel","tag":"Feliz Natal","segundos_por_tela":4.5,"telas":[
+{"tipo":"capa","figura":"noel-1-prancheta.svg","titulo":"Este Natal, o Noel <em>veio de fiscal</em>.","lead":"E a lista dele é outra: a documentação da sua farmácia está completa e no prazo?"},
+{"tipo":"lista","figura":"noel-2-lupa.svg","selo":"A lista do Noel","titulo":"Ele confere <em>um por um</em>","itens":["Licença sanitária e AFE válidas","Regularidade no CRF em dia","POPs revisados e assinados pelo RT","PGRSS atualizado"]},
+{"tipo":"texto","figura":"noel-3-calendario.svg","selo":"Validade","titulo":"Documento vencido <em>não ganha presente</em>","paragrafos":["Anote cada vencimento numa agenda e comece a renovação <b>antes</b> do prazo. Cada documento tem a sua regra, conforme o estado e o município."]},
+{"tipo":"texto","figura":"noel-4-feliz.svg","selo":"Na inspeção","titulo":"Pasta completa, <em>fiscal feliz</em>","paragrafos":["Tudo organizado, dentro da validade e à mão na hora da visita."]},
+{"tipo":"final","titulo":"Que tal um Natal e um Ano Novo <em>mais tranquilos?</em> E um fiscal mais feliz?","cta":"Contrate a Organize Farma. Documento faltando ou vencendo? Nós resolvemos para você. Chame no Direct."}]}
