@@ -80,6 +80,8 @@ oficial antes de ir para a arte.
 - [ ] Res. CFF 2026 sobre fotobioestimulação (571ª plenária, set/2026) (conferir número e publicação)
 - [ ] Res. CFF 2026 sobre operação de equipamentos de saúde (572ª plenária, out/2026) (conferir número e publicação)
 - [ ] Res. CFF 2026 sobre perfuração humanizada e body piercing (notícia CFF de 15/12/2026) (conferir número e publicação no DOU)
+- [ ] CFF: diretrizes para estruturar protocolos farmacêuticos (notícia CFF de 16/12/2026) (conferir número da resolução e publicação no DOU)
+- [ ] CFF: guia interativo para qualificar a dispensação de medicamentos (notícia CFF de 15/12/2026) (conferir conteúdo)
 - [x 2026-12-01] Res. CFF 12/2026 (DOU 13/10/2026): RQE (Registro de Qualificação de Especialista): o que é, caminhos de elegibilidade (art. 6º), o que não faz (não amplia atribuições, não é requisito geral, títulos da 580/2013 não viram RQE), designação de especialista exige RQE ativo nas especialidades implementadas (reel)
 - [x 2026-11-17] Res. CFF 13/2026: atribuições do farmacêutico no cuidado das DCNTs (rastreamento, telemonitoramento, vacinação, pé diabético, curativos de menor complexidade, encaminhamento, notificação) e condições (estrutura, capacitação, protocolos, art. 8º) (reel)
 
@@ -108,6 +110,7 @@ oficial antes de ir para a arte.
 - [x 2026-12-10] Por que é difícil delegar: 4 frases de quem segura tudo (ninguém faz do meu jeito, eu faço mais rápido, não quero incomodar, mas eu gosto de fazer), a qualidade por trás e um ajuste para cada + teste da semana com 3 perguntas; liga com o card de 09/12 (carrossel)
 - [x 2026-12-13] Em que hora do dia você rende mais? Observar o próprio horário de energia, reservar o melhor horário para o que pede foco (escrituração, pedido de compras, estudo), deixar o automático para quando a energia cai; sem escolha de turno, escolher a ordem das tarefas (stories com enquete + bastidor da semana e caixa de perguntas)
 - [x 2026-12-17] Como ouvir feedback sem se defender: 4 reações comuns (explicar na hora, concordar com tudo, remoer por dias, descartar), 3 frases para a hora (pede exemplo, pede tempo, agradece), separar em 3 partes (faz sentido, preciso entender, não serve agora) + 3 perguntas; liga com o card de 16/12 (carrossel)
+- [x 2026-12-24] Por que é difícil pedir ajuda: 4 pensamentos que seguram o pedido (vão achar que eu não sei, não quero dar trabalho, sempre resolvi sozinho, nem sei o que perguntar), a qualidade por trás de cada um (imagem, consideração, autonomia, clareza), pedido claro em 3 passos (o que já tentei, onde travei, o que preciso) + 3 perguntas; liga com o card de 23/12 (carrossel)
 
 ## LEVE — Sextou
 - [ ] "Sextou… só que não": o farmacêutico de plantão no fim de semana (descartado em 06/11: tema sensível para donos de farmácia e entidades)
