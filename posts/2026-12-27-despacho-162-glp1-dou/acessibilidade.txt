@@ -1,0 +1,14 @@
+Tela 1:
+Arte em fundo azul-marinho da Organize Farma. Selo: "Alerta". Título: "Saiu no DOU: a suspensão dos insumos de GLP-1". Texto: "O Despacho Anvisa nº 162/2026 (DOU 24/12/2026) formaliza a decisão de 16/12. E traz um detalhe: o prazo conta de 21/12/2026." Toque para continuar.
+
+Tela 2:
+Arte em fundo azul-marinho. Selo: "Despacho nº 162/2026". Título: "O que vale para a manipulação". Importação suspensa por 270 dias, contados de 21/12/2026: insumos agonistas e coagonistas de GLP-1/GIP para manipulação magistral (inciso III). Estoque liberado em definitivo antes de 21/12: pode ser usado, conforme as normas sanitárias (inciso IV). Ainda não liberado (importado, sob termo de guarda ou embarcado antes de 21/12): só com análise satisfatória do INCQS (inciso V). Até a liberação: proibido vender, distribuir, fracionar, manipular ou usar (inciso VI). Destaque: não atinge insumos para medicamentos registrados. A Anvisa reavalia antes do fim dos 270 dias.
+
+Tela 3:
+Arte em fundo azul-marinho. Enquete: "Os insumos de GLP-1 da sua farmácia já estão separados por situação?" Opções: Sim, liberado × pendente; Estou organizando; Não manipulo GLP-1. Texto: "Vote na figurinha. Não existe resposta errada."
+
+Tela 4:
+Arte em fundo azul-marinho. Selo: "Bastidor da semana". Título: "O que passou aqui no perfil". Segunda: alerta dos insumos de GLP-1. Terça: farmacêutico obrigatório no SUS (PL 4.135/2012). Quarta: quem ajuda você a crescer. Quinta: por que é difícil pedir ajuda. Sexta: Papai Noel fiscal e a documentação. Sábado: piso salarial ainda não é lei. Destaque: na caixa de perguntas, que dúvida sobre o Despacho 162 você quer ver respondida?
+
+Tela 5:
+Logo da Organize Farma Consultoria e Treinamento. Frase: "Cada lote com sua situação: liberado, pendente ou bloqueado." Texto: está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct. Fonte: Despacho Anvisa da Diretoria Colegiada nº 162, de 23/12/2026, publicado no Diário Oficial da União de 24/12/2026, edição 242, seção 1, página 465.

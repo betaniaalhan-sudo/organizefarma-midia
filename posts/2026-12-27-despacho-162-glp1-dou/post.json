@@ -1,0 +1,52 @@
+{
+ "formato": "stories",
+ "tag": "Domingo · Alerta VISA",
+ "telas": [
+  {
+   "tipo": "capa",
+   "selo": "Alerta",
+   "titulo": "Saiu no DOU: a suspensão dos insumos de <em>GLP-1</em>",
+   "lead": "O <b>Despacho Anvisa nº 162/2026</b> (DOU 24/12/2026) formaliza a decisão de 16/12. E traz um detalhe: o prazo conta de <b>21/12/2026</b>.",
+   "dica": "Toque para continuar →"
+  },
+  {
+   "tipo": "lista",
+   "selo": "Despacho nº 162/2026",
+   "titulo": "O que vale para a manipulação",
+   "itens": [
+    "<b>Importação suspensa</b> por 270 dias, contados de 21/12/2026: IFAs agonistas e coagonistas de GLP-1/GIP para manipulação magistral (inc. III).",
+    "<b>Estoque liberado em definitivo</b> antes de 21/12: pode ser usado, conforme as normas sanitárias (inc. IV).",
+    "<b>Ainda não liberado</b> (importado, sob TGR ou embarcado antes de 21/12): só com análise satisfatória do INCQS (inc. V).",
+    "<b>Até a liberação:</b> proibido vender, distribuir, fracionar, manipular ou usar (inc. VI)."
+   ],
+   "alerta": "Não atinge insumos para <b>medicamentos registrados</b>. A Anvisa reavalia antes do fim dos 270 dias."
+  },
+  {
+   "tipo": "enquete",
+   "selo": "Enquete",
+   "pergunta": "Os insumos de GLP-1 da sua farmácia já estão separados por situação?",
+   "opcoes": ["Sim, liberado × pendente", "Estou organizando", "Não manipulo GLP-1"],
+   "lead": "Vote na figurinha. Não existe resposta errada."
+  },
+  {
+   "tipo": "lista",
+   "selo": "Bastidor da semana",
+   "titulo": "O que passou aqui no perfil",
+   "itens": [
+    "<b>Seg:</b> alerta dos insumos de GLP-1",
+    "<b>Ter:</b> farmacêutico obrigatório no SUS (PL 4.135/2012)",
+    "<b>Qua:</b> quem ajuda você a crescer",
+    "<b>Qui:</b> por que é difícil pedir ajuda",
+    "<b>Sex:</b> Papai Noel fiscal e a documentação",
+    "<b>Sáb:</b> piso salarial ainda não é lei"
+   ],
+   "alerta": "Na <b>caixa de perguntas</b>: que dúvida sobre o Despacho 162 você quer ver respondida?"
+  },
+  {
+   "tipo": "final",
+   "titulo": "Cada lote com sua situação: liberado, pendente ou bloqueado.",
+   "cta": "Está com dificuldade? Sua empresa ainda não resolveu isso? <b>Fale com a Organize Farma. Nós resolvemos para você.</b> Chame no Direct.",
+   "fontes": "Despacho Anvisa/DC nº 162, de 23/12/2026 (DOU 24/12/2026, ed. 242, seção 1, p. 465)."
+  }
+ ]
+}
