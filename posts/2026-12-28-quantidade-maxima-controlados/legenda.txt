@@ -1,0 +1,25 @@
+Receita de controlado pedindo 3 meses de tratamento: dá para aviar tudo?
+
+Depende do receituário. A Portaria SVS/MS 344/1998 limita a quantidade que cada receita pode conter, e conferir isso faz parte da dispensação.
+
+Limite por receituário:
+- Notificação de Receita A: até 5 ampolas ou 30 dias de tratamento (art. 43)
+- Notificação de Receita B: até 5 ampolas ou 60 dias de tratamento (art. 46)
+- Notificação Especial de retinoides (C2): até 5 ampolas ou 30 dias de tratamento (art. 50, § 1º)
+- Receita de Controle Especial (C1 e C5): até 5 ampolas ou 60 dias de tratamento, para cada substância (art. 59)
+
+Exceção: antiparkinsonianos e anticonvulsivantes na Receita de Controle Especial podem ter quantidade para até 6 meses de tratamento (art. 59, parágrafo único).
+
+Quantas substâncias? A Notificação de Receita traz somente uma substância ou um medicamento que a contenha (art. 35, § 7º). A Receita de Controle Especial pode ter no máximo 3 substâncias da lista C1 (art. 57).
+
+Passou do limite? O prescritor precisa preencher justificativa com o CID ou diagnóstico e posologia, com data e assinatura (arts. 43, § 1º; 46, § 1º; 60). Na Notificação A, a justificativa acompanha a notificação e segue com a RMNRA (art. 43, § 2º). Na Receita de Controle Especial, vai nas duas vias (art. 60). Sem justificativa e acima do limite, fale com o prescritor antes de dispensar.
+
+B2 (anorexígenos) e talidomida têm regras próprias. E as regras de quantidade valem também para a receita eletrônica (RDC Anvisa 1.000/2025, art. 20).
+
+Base normativa: Portaria SVS/MS nº 344/1998, arts. 35, 43, 46, 50, 57, 59 e 60; RDC Anvisa nº 1.000/2025, art. 20.
+
+Está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct.
+
+Salve este post para consultar no balcão e compartilhe com a equipe da farmácia.
+
+#vigilanciasanitaria #farmacia #farmaceutico #medicamentoscontrolados #portaria344

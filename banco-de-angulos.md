@@ -22,7 +22,8 @@ oficial antes de ir para a arte.
 - [x 2026-12-19] Receita escaneada ou fotografada não é receita eletrônica: PDF de papel digitalizado, foto e documento físico assinado depois não são receituário eletrônico; eletrônica é nato-digital integrada ao SNCR; assinatura NR/RCE qualificada, RET avançada ou qualificada; validar assinatura (ITI) e consultar SNCR são verificações diferentes (Anvisa: webinar RDC 1.000/2025, mar/2026; Cartilha SNCR farmácias, set/2026) (card mito × verdade)
 - [ ] Validade de cada receituário controlado (NR A, B, B2, RCE)
 - [x 2026-12-05] Notificação de outro estado vale: A, B, B2 e Especial de retinoides com validade nacional de 30 dias, talidomida 20 dias; NRA e RCE de outra UF sem visto da vigilância (RDC 873/2024; Perguntas e Respostas SNCR, perguntas 1 a 4) (card mito × verdade)
-- [ ] Quantidade máxima por receita (Portaria 344/98)
+- [x 2026-12-28] Quantidade máxima por receita (Portaria 344/98): A 5 ampolas/30 dias (art. 43), B 5 ampolas/60 dias (art. 46), C2 5 ampolas/30 dias (art. 50 § 1º), RCE C1/C5 5 ampolas/60 dias por substância (art. 59), antiparkinsonianos e anticonvulsivantes até 6 meses (art. 59 p.ú.); 1 substância por notificação (art. 35 § 7º), até 3 C1 por RCE (art. 57); acima do limite, justificativa com CID ou diagnóstico e posologia (arts. 43 § 1º, 46 § 1º, 60); vale para receita eletrônica (RDC 1.000/2025, art. 20) (carrossel)
+- [ ] Quantidade e validade da Notificação B2 (anorexígenos, RDC 58/2007) e da talidomida (conferir)
 
 ## ATM — Antimicrobianos e GLP-1
 - [x 2026-11-04] Validade de 10 dias da receita de antimicrobiano (card)

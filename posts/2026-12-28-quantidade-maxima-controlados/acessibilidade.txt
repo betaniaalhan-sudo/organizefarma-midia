@@ -1,0 +1,20 @@
+Tela 1:
+Arte em fundo azul-marinho da Organize Farma. Título: "Receita de controlado: quanto ela pode pedir?". Texto: "A Portaria 344/1998 limita a quantidade por receituário. Confira antes de dispensar, no papel ou na receita eletrônica." Arraste para o lado.
+
+Tela 2:
+Arte em fundo azul-marinho. Título: "Ampolas ou dias de tratamento", limite por receituário. Tabela: Notificação A (amarela), até 5 ampolas ou 30 dias de tratamento (artigo 43). Notificação B (azul), até 5 ampolas ou 60 dias de tratamento (artigo 46). Notificação Especial de retinoides (C2), até 5 ampolas ou 30 dias de tratamento (artigo 50, parágrafo 1º). Receita de Controle Especial (C1 e C5), até 5 ampolas ou 60 dias, para cada substância (artigo 59). Nota: B2 (anorexígenos) e talidomida têm regras próprias; confira a norma específica.
+
+Tela 3:
+Arte em fundo azul-marinho. Destaque: "6 meses" para antiparkinsonianos e anticonvulsivantes. Texto: na Receita de Controle Especial, esses medicamentos podem ter quantidade para até 6 meses de tratamento (artigo 59, parágrafo único). Os demais C1 e C5 seguem o limite de 60 dias.
+
+Tela 4:
+Arte em fundo azul-marinho. Título: "Cada receituário tem seu limite". Notificação de Receita: somente uma substância ou um medicamento que a contenha (artigo 35, parágrafo 7º). Receita de Controle Especial: no máximo 3 substâncias da lista C1 por receita (artigo 57). Fórmula magistral: concentração dentro do que consta na literatura oficialmente reconhecida (artigos 43, parágrafo 3º; 46, parágrafo 2º; 60, parágrafo único).
+
+Tela 5:
+Arte em fundo azul-marinho. Título: "Precisa de justificativa do prescritor". Com CID ou diagnóstico e posologia, data e assinatura (artigos 43, parágrafo 1º; 46, parágrafo 1º; 60). Notificação A: a justificativa acompanha a notificação e segue com a RMNRA (artigo 43, parágrafo 2º). Receita de Controle Especial: justificativa datada e assinada nas duas vias (artigo 60). Destaque: sem justificativa e acima do limite? Fale com o prescritor antes de dispensar.
+
+Tela 6:
+Arte em fundo azul-marinho. Título: "Faça estas 4 perguntas". Pela posologia, a quantidade passa de 30 ou 60 dias? Injetável: são mais de 5 ampolas? Quantas substâncias estão no receituário? Passou do limite: tem justificativa com CID ou diagnóstico, data e assinatura? Nota: as regras de quantidade valem também para a receita eletrônica (RDC Anvisa 1.000/2025, artigo 20).
+
+Tela 7:
+Logo da Organize Farma Consultoria e Treinamento. Frase: "Conferir a quantidade é parte da dispensação, não detalhe." Texto: está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Chame no Direct. Fontes: Portaria SVS/MS 344/1998, artigos 35, 43, 46, 50, 57, 59 e 60; RDC Anvisa 1.000/2025, artigo 20.
