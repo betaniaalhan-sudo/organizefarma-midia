@@ -48,7 +48,7 @@ oficial antes de ir para a arte.
 - [ ] Sala de serviços: requisitos mínimos
 - [ ] Testes rápidos na farmácia: registro e laudo
 - [ ] Vacinação na farmácia: o que conferir antes de começar
-- [ ] Declaração de serviço farmacêutico: o que não pode faltar
+- [x 2026-12-29] Declaração de Serviço Farmacêutico: o que não pode faltar (RDC 44/2009, art. 81: entrega obrigatória, papel com dados do estabelecimento e do usuário, 2 vias, data/assinatura/carimbo CRF; na atenção farmacêutica valores com referência, frase de alerta, dados do medicamento administrado, orientação e plano; proibida para propaganda ou indicar medicamento sob prescrição; sigilo art. 82; guarda 5 anos art. 89) (reel)
 
 ## PUB — Publicidade e comunicação (RDC 96/2008)
 - [x 2026-12-07] O que a farmácia pode e não pode postar sobre medicamentos: sob prescrição só para profissionais (arts. 27, 29, 32), preço em lista e preço integral no desconto (arts. 11, 18, 47), medicamento não é prêmio/brinde (arts. 5º, 8º, 10), MIP com advertência e sem celebridade (arts. 23, 24, 26) + checklist (carrossel, RDC 96/2008)

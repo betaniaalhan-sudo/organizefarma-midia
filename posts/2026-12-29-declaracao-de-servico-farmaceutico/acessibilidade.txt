@@ -1,0 +1,14 @@
+Tela 1:
+Arte em fundo azul-marinho da Organize Farma. Título: "Fez o serviço farmacêutico? Entregue a declaração." Texto: "A Declaração de Serviço Farmacêutico é obrigatória após o serviço (RDC 44/2009, art. 81). Veja o que não pode faltar."
+
+Tela 2:
+Arte em fundo azul-marinho. Selo: "Básico". Título: "Como deve ser emitida". Lista: em papel com nome, endereço, telefone e CNPJ do estabelecimento (parágrafo 1º); com a identificação do usuário ou do responsável legal (parágrafo 1º); em duas vias, a primeira para o usuário e a segunda arquivada na farmácia (parágrafo 4º); data, assinatura e carimbo com o CRF do farmacêutico que fez o serviço (parágrafo 2º).
+
+Tela 3:
+Arte em fundo azul-marinho. Selo: "Atenção farmacêutica". Título: "O que não pode faltar". Lista: valores medidos com os valores de referência, quando houver medição; a frase de alerta "este procedimento não tem finalidade de diagnóstico e não substitui a consulta médica ou a realização de exames laboratoriais"; medicamento administrado com nome, DCB, concentração, via, lote e registro na Anvisa; orientação farmacêutica e plano de intervenção, quando houver.
+
+Tela 4:
+Arte em fundo azul-marinho. Selo: "Cuidado". Título: "Declaração não é propaganda". Lista: é proibido usar a declaração para propaganda ou publicidade (parágrafo 3º); nem para indicar medicamento que exige prescrição (parágrafo 3º); os dados do usuário são sigilosos e só servem ao serviço (artigo 82); a segunda via fica guardada por no mínimo 5 anos para a fiscalização (artigo 89).
+
+Tela 5:
+Logo da Organize Farma Consultoria e Treinamento. Título: "Seus serviços estão em dia?" Texto: Está com dificuldade? Sua empresa ainda não resolveu isso? Fale com a Organize Farma. Nós resolvemos para você. Fazemos o licenciamento de consultório farmacêutico, telefarmácia e farmácia. Chame no Direct. Fontes: RDC Anvisa 44/2009, artigos 81, 82 e 89. Confira também as exigências da vigilância sanitária do seu estado e município.
