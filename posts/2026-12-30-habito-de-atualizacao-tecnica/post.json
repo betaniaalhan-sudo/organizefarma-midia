@@ -1,0 +1,19 @@
+{
+ "formato": "card",
+ "tag": "Carreira · Mentoria",
+ "telas": [
+  {
+   "tipo": "lista",
+   "selo": "Para 2027",
+   "titulo": "Norma nova sai o ano todo. <em>Crie um hábito para acompanhar</em>",
+   "itens": [
+    "<b>Horário fixo:</b> 30 minutos por semana na agenda, como compromisso.",
+    "<b>Fonte oficial:</b> Anvisa, Diário Oficial da União, CFF e o CRF do seu estado. Print de grupo não é fonte.",
+    "<b>Anote o que muda:</b> número da norma, data de vigência e o que a farmácia precisa fazer.",
+    "<b>Leve para a equipe:</b> 5 minutos na reunião ou um recado no mural."
+   ],
+   "nota": "Quem acompanha as normas vira referência para a equipe. Isso também é crescer na carreira.",
+   "cta": "Quer desenvolver sua carreira e ter mais tempo de qualidade? <b>Fale com a Organize Farma sobre a mentoria de desenvolvimento de carreira.</b> Chame no Direct."
+  }
+ ]
+}
