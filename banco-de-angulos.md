@@ -127,6 +127,7 @@ oficial antes de ir para a arte.
 - [x 2026-12-04] Amigo secreto da farmácia: lista de desejos do farmacêutico (receita legível, registros dos controlados, site da Anvisa e SNCR estáveis, fiscal no dia certo, validade, gerente parceiro) + mentoria (reel, lista da Dra. Betânia)
 - [x 2026-12-11] O farmacêutico na ceia de Natal: clássicos (sacola de remédios da tia, foto do exame, decifrar a letra da receita, "abre dia 25?") + na ceia você é convidado, não plantonista; dúvida séria no lugar certo + mentoria (reel)
 - [x 2026-12-18] Retrospectiva 2026 de quem vive na farmácia: hits do ano no balcão (tem o genérico, "posso tirar uma dúvida?", telefone na hora do almoço, conferir validade) + o tempo para você entrou na retrospectiva? + mentoria (reel)
+- [x 2027-01-01] 1º de janeiro na farmácia, expectativa × realidade (fila de quem exagerou na ceia, "vocês abrem hoje?" feita de dentro da farmácia, resolução do cliente "este ano eu tomo certinho", metas escritas no intervalo do almoço) + uma meta de 2027 só sua, fora da farmácia (hobby, viagem, curso que não é de trabalho, família) + brinde a quem está de plantão + mentoria (reel, feriado de 1º/01)
 - [x 2026-12-06] Presente para você em 2027: 3 perguntas para fechar 2026 (o que fez o ano valer a pena, com quem passar mais tempo, o que deixar em 2026) + enquete "em 2027, o que você quer ter mais?" + bastidor da semana e caixa de perguntas (stories)
 
 ## CAR (antigo) — Responsabilidade técnica
