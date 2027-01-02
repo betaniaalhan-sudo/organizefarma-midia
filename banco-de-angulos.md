@@ -45,7 +45,7 @@ oficial antes de ir para a arte.
 
 ## SERV — Serviços farmacêuticos
 - [ ] EAC (RDC 978/2025): o que a farmácia precisa para oferecer
-- [ ] Sala de serviços: requisitos mínimos
+- [x 2027-01-02] Sala de serviços: requisitos mínimos. Aferição de pressão/glicemia não é no balcão: ambiente próprio, separado da dispensação e da circulação, com privacidade, lavatório, sabonete líquido, toalha descartável, gel, lixeira com pedal e tampa, sanitário sem passar pelo ambiente, primeiros socorros (RDC 44/2009, art. 15); limpeza diária registrada (art. 16); só serviço indicado no licenciamento, após inspeção (art. 61, §§ 3º-4º); aferição não é diagnóstico (art. 69) (card mito × verdade)
 - [ ] Testes rápidos na farmácia: registro e laudo
 - [ ] Vacinação na farmácia: o que conferir antes de começar
 - [x 2026-12-29] Declaração de Serviço Farmacêutico: o que não pode faltar (RDC 44/2009, art. 81: entrega obrigatória, papel com dados do estabelecimento e do usuário, 2 vias, data/assinatura/carimbo CRF; na atenção farmacêutica valores com referência, frase de alerta, dados do medicamento administrado, orientação e plano; proibida para propaganda ou indicar medicamento sob prescrição; sigilo art. 82; guarda 5 anos art. 89) (reel)
